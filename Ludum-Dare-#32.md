@@ -1,0 +1,1 @@
+(using french timezone, from Saturday 3am to Monday 3am)
