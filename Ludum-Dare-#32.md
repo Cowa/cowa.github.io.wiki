@@ -26,3 +26,8 @@ The game will be divided into several stages.
 
 Quick sleeping time until 8 AM.  
 Let the brain be free to think!
+
+## 8:00 AM
+
+Awake!  
+New ideas in mind.
