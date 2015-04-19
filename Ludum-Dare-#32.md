@@ -1,5 +1,7 @@
 (using french timezone, from Saturday 3 AM to Monday 3 AM)
 
+# First day
+
 ## 3 AM
 
 Theme announced: **An Unconventional Weapon**
@@ -33,3 +35,12 @@ Awake!
 New ideas in mind.
 
 Let's start coding...
+
+## 3:10 AM (next day)
+
+End of the first day... during the second day  
+I lost a lot of time trying to understand Elm. But it's fun. Having the final game may be a little hard though.
+
+Time to :sleeping: 
+
+# Second day
